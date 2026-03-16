@@ -1,0 +1,14 @@
+# Core dependencies for Markdown to PDF conversion
+markdown>=3.4.0
+weasyprint>=60.0
+
+# Optional but recommended extensions for markdown
+# These are automatically included with markdown's 'extra' extension
+# but listed here for clarity
+PyYAML>=6.0  # For YAML metadata support in markdown
+
+# Additional useful packages for enhanced functionality
+# Uncomment if needed:
+# python-slugify>=7.0.0  # For generating filename slugs
+# watchdog>=3.0.0  # For watching file changes (auto-convert)
+# beautifulsoup4>=4.12.0  # For HTML parsing and manipulation
